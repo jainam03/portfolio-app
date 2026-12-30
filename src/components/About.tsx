@@ -4,8 +4,8 @@ import { AnimatedSection } from '@/components/AnimatedSection';
 
 const stats = [
   { label: 'Projects', value: String(projects.length), icon: FolderOpen },
-  { label: 'Publications', value: '2', icon: BookOpen },
-  { label: 'PGDM GPA', value: '7.98', icon: Trophy },
+  { label: 'Publications', value: '1', icon: BookOpen },
+  { label: 'PGDM GPA', value: '8.17', icon: Trophy },
 ];
 
 export default function About() {

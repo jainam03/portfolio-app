@@ -22,8 +22,8 @@ export const personalInfo = {
 export const about = {
   headline: "Business design student. Operations analyst. Structured problem-solver.",
   paragraphs: [
-    "PGDM Business Design student at WeSchool, with a B.E. in Information Technology and a functional concentration in Operations.",
-    "I map processes, analyze operational and market data, and turn findings into practical workflows, dashboards, and decision-support tools.",
+    "Second-year PGDM (Business Design) student at WeSchool with a B.E. in Information Technology and experience in procurement analytics and process analysis.",
+    "I diagnose ambiguous operational problems through journey mapping, VA/NVA analysis and stakeholder research, and turn findings into dashboards, digital workflows and AI-enabled prototypes. Seeking operations, supply chain, analytics and process improvement roles.",
   ],
   traits: [
     "Process Analysis",
@@ -39,11 +39,11 @@ export const education = [
     institution: "WeSchool (Prin. L.N. Welingkar Institute)",
     period: "2025 – 2027",
     location: "Mumbai",
-    grade: "7.98 / 10",
+    grade: "8.17 / 10",
     highlights: [
       "Major: Design Thinking, Strategy & Consulting",
       "Functional Concentration: Operations",
-      "Projects span QSR process analysis, gifting UX, and C&D carbon tracking",
+      "Projects span process analysis (QSR, DigiYatra), analytics (procurement) and sustainability analysis (C&D waste).",
     ],
   },
   {
@@ -53,25 +53,9 @@ export const education = [
     location: "Mumbai",
     grade: "76.20%",
     highlights: [
-      "Published 2 research papers in peer-reviewed journals",
+      "Published 1 research paper in a peer-reviewed journal",
       "Runners-up at Global Deepfake Discovery Hackathon (Cyber Peace Foundation)",
     ],
-  },
-  {
-    degree: "Higher Secondary Certificate (HSC)",
-    institution: "SIES College, Mumbai",
-    period: "2020",
-    location: "Mumbai",
-    grade: "75.85%",
-    highlights: [],
-  },
-  {
-    degree: "Secondary School Certificate (SSC)",
-    institution: "Shree Sanatan Dharam Vidyalaya, Mumbai",
-    period: "2018",
-    location: "Mumbai",
-    grade: "92.20%",
-    highlights: [],
   },
 ];
 
@@ -176,6 +160,47 @@ export const projects: Project[] = [
         label: "View Presentation",
         mode: "storage-pdf",
         storageKey: "qsr",
+        available: true,
+      },
+    ],
+  },
+  {
+    id: "p7",
+    slug: "loopsociety-complaint-management",
+    title: "LoopSociety — Housing-Society Complaint Management",
+    domain: "Product & Process Design",
+    projectType: "Workflow prototype",
+    focusAreas: ["product", "operations"],
+    teamContext: "Group project (2 members)",
+    period: "Dec '26",
+    summary:
+      "Surveyed residents and committee members, then built a complaint management prototype with duplicate detection, assignment and resolution tracking.",
+    tags: ["Survey Research", "Process Design", "Workflow Design", "AI Prototype"],
+    impact: "17/20 and 18/20 survey respondents reported complaint and recurring-issue gaps",
+    problem:
+      "Residents reported complaints getting lost in informal communication channels (17/20 survey respondents), and recurring issues were poorly coordinated within wings (18/20 respondents).",
+    approach:
+      "Surveyed residents and committee members, then built a housing-society complaint management prototype in Google AI Studio with resident- and committee-facing workflows.",
+    tools: ["Google AI Studio", "Survey Research", "Workflow Design"],
+    insights: [
+      "Fragmented complaint handling affected committee coordination.",
+      "Structured tracking and handover workflows make recurring issues visible.",
+    ],
+    outcome:
+      "Prototype with duplicate detection, complaint assignment, resolution tracking and handover workflows.",
+    artifacts: [
+      {
+        type: "presentation",
+        label: "View Presentation",
+        mode: "storage-pdf",
+        storageKey: "loopsociety",
+        available: true,
+      },
+      {
+        type: "prototype",
+        label: "View Prototype",
+        mode: "external",
+        url: "https://loopsociety.ai.studio/",
         available: true,
       },
     ],
@@ -290,69 +315,32 @@ export const projects: Project[] = [
     focusAreas: ["technology", "analytics"],
     period: "Aug '23 – May '24",
     summary:
-      "Processed 3,695 labelled audio samples and evaluated deepfake detection models using accuracy and error metrics.",
-    tags: ["Python", "RNN", "ML", "Audio Processing", "Research"],
-    impact: "3,695 labelled audio samples · Research publication · Hackathon runners-up",
+      "Developed an audio deepfake detection app using Python, Flask, and PyTorch, evaluated on 3,695 labelled audio samples with ~90% accuracy.",
+    tags: ["Python", "Flask", "PyTorch", "RNN", "Audio Processing"],
+    impact: "3,695 labelled audio samples · ~90% accuracy · NFSU publication · Hackathon runners-up",
     problem:
       "With the proliferation of AI-generated audio, distinguishing real from deepfake voice content is a high-stakes security challenge — yet accessible, accurate detection tools remain scarce.",
     approach:
-      "Processed and prepared a labelled audio dataset of 3,695 samples, then evaluated detection models using accuracy and error metrics.",
+      "Developed an audio deepfake detection application using Python, Flask, and PyTorch to classify recordings as authentic or fake with confidence scores; evaluated on 3,695 labelled audio samples, achieving approximately 90% accuracy.",
     tools: [
       "Python",
+      "Flask",
+      "PyTorch",
       "RNN / Deep Learning",
       "Audio Preprocessing",
-      "Data Annotation",
     ],
     insights: [
       "The project focused on measurable model evaluation across labelled real and deepfake audio samples.",
-      "The work contributed to a published review paper on deepfake voice detection.",
+      "The work contributed to a co-authored review paper published in the NFSU Journal of Cyber Security & Digital Forensics.",
     ],
     outcome:
-      "Functional deepfake detection model. Research published in GIS Science Journal (Feb '24). Team placed Runners-up at the Global Deepfake Discovery Hackathon organised by Cyber Peace Foundation (Mar '24).",
+      "Functional deepfake detection model. Co-authored a review paper published in the NFSU Journal of Cyber Security & Digital Forensics (Jun '24). Team placed Runners-up at the Global Deepfake Discovery Hackathon organised by Cyber Peace Foundation (Mar '24).",
     artifacts: [
       {
         type: "prototype",
         label: "View Prototype",
         mode: "external",
         url: "https://fakebreaker.vercel.app/",
-        available: true,
-      },
-    ],
-  },
-  {
-    id: "p5",
-    slug: "evenix-blockchain-ticketing",
-    title: "Evenix — Blockchain Ticketing System",
-    domain: "Tech & Blockchain",
-    projectType: "Smart-contract simulation",
-    focusAreas: ["technology"],
-    period: "Aug '23 – May '24",
-    summary:
-      "Designed a Solidity-based blockchain ticketing platform with smart contracts to prevent duplication and enable tamper-proof traceability.",
-    tags: ["Solidity", "Blockchain", "Smart Contracts", "Systems Design"],
-    impact: "Smart-contract simulation for ticket uniqueness and traceability",
-    problem:
-      "Ticket fraud, duplication, and resale manipulation are systemic issues in event-based transaction systems — undermining revenue integrity and user trust.",
-    approach:
-      "Developed a Solidity-based simulation of a blockchain ticketing platform. Designed smart contract logic to enforce ticket uniqueness, prevent duplication, and enable full transaction traceability from issuance to redemption.",
-    tools: [
-      "Solidity",
-      "Blockchain",
-      "Smart Contract Design",
-      "Systems Documentation",
-    ],
-    insights: [
-      "Blockchain's immutability is structurally well-suited to high-fraud-risk transactional systems.",
-      "Feasibility for real-world deployment hinges on gas cost optimisation vs. fraud prevention ROI.",
-    ],
-    outcome:
-      "Functional simulation with documented smart-contract architecture. Real-world deployment impact was not measured.",
-    artifacts: [
-      {
-        type: "prototype",
-        label: "View Prototype",
-        mode: "external",
-        url: "https://myevenix.vercel.app/",
         available: true,
       },
     ],
@@ -373,15 +361,16 @@ export const experience: Experience[] = [
     organization: "Roquette",
     period: "May 2026 – Jul 2026",
     impact: [
-      "Analyzed supply-demand dynamics, cyclicality, and macroeconomic factors to develop pricing insights and support data-driven sourcing decisions.",
-      "Built an integrated Power BI model combining pricing, production, inventory, and demand data for trend analysis and scenario review.",
-      "Designed standardized update protocols and QA checks to maintain data quality and model consistency across monthly cycles.",
+      "Built a multi-source Power BI dashboard integrating pricing, inventory and demand-supply data into a unified decision-support view for purchase planning.",
+      "Narrowed 30–35 candidate pricing drivers to 5–6 recurring demand-supply drivers with procurement stakeholders, using persona and journey mapping to align the dashboard to purchase-manager needs.",
+      "Rebuilt the Power BI calendar model across three reporting conventions and built a Python/GitHub Actions extraction pipeline, with a documented Excel refresh process for handover.",
     ],
     tools: [
       "Power BI",
-      "Market Analysis",
-      "Data Quality",
-      "Sourcing Decisions",
+      "Procurement Analytics",
+      "Demand Planning",
+      "Python",
+      "Excel",
     ],
   },
 ];
@@ -401,8 +390,10 @@ export const skills: Skill[] = [
       "Workflow Design",
       "Process Mapping",
       "Process Improvement",
-      "Root Cause Analysis",
-      "Gemba Study",
+      "Lean (VA/NVA, Gemba, Cycle Efficiency)",
+      "Demand-Supply Analysis",
+      "Purchase Planning",
+      "Requirements Gathering",
     ],
   },
   {
@@ -410,26 +401,28 @@ export const skills: Skill[] = [
     icon: "📊",
     items: [
       "Data Analysis",
-      "Data Visualization",
       "Dashboard Development",
       "Power BI",
+      "SQL (Basic)",
+      "Python (Basic)",
+      "MS Excel",
+      "Tableau",
       "Business Intelligence",
-      "AI / GenAI Tools",
     ],
   },
   {
     category: "Tools & Platforms",
     icon: "💻",
     items: [
-      "Excel",
-      "PowerPoint",
-      "Word",
-      "VS Code",
+      "MS Excel",
+      "Power BI",
+      "Tableau",
+      "SQL",
+      "Python",
       "GitHub",
-      "Replit",
-      "Lovable",
-      "Bolt",
-      "Google Stitch",
+      "Notion",
+      "Figma",
+      "Canva",
     ],
   },
   {
@@ -440,7 +433,7 @@ export const skills: Skill[] = [
       "Stakeholder Management",
       "Cross-functional Collaboration",
       "Communication",
-      "Adaptability",
+      "Requirements Writing",
     ],
   },
 ];
@@ -449,52 +442,45 @@ export type Certification = {
   title: string;
   issuer: string;
   year: string;
-  credentialUrl?: string;
 };
 
 export const certifications: Certification[] = [
-  {
-    title: "Leading with Generative AI",
-    issuer: "Harvard Business Impact Enterprise",
-    year: "2026",
-  },
   {
     title: "AI Fluency Framework & Foundation",
     issuer: "Anthropic",
     year: "2026",
   },
   {
-    title: "Process Improvement",
-    issuer: "Harvard Business Impact Enterprise",
-    year: "2026 · Pursuing",
+    title: "Prompt Engineering Basics",
+    issuer: "Coursera",
+    year: "2025",
   },
 ];
 
 export const aiTools = [
-  "ChatGPT / Codex",
+  "OpenAI Codex",
   "Claude",
   "GitHub Copilot",
+  "Google AI Studio",
   "Gemini",
-  "Google Antigravity",
+  "NotebookLM",
 ];
 
 export const languages = ["English", "Hindi", "Gujarati", "Marathi"];
 export const interests = ["Cricket", "Chess", "Music"];
 
-export const leadership = [
+export type Leadership = {
+  role: string;
+  organization: string;
+  period: string;
+  impact?: string;
+};
+
+export const leadership: Leadership[] = [
   {
     role: "Member, Management Council",
     organization: "WeSchool",
     period: "Apr '26 – Present",
-    impact:
-      "Co-led planning and execution of a flagship industry-academia event, coordinating students, faculty, alumni, industry leaders, and volunteer teams.",
-  },
-  {
-    role: "Management Co-head",
-    organization: "Google Developer Student's Club",
-    period: "Feb '23 – Sept '23",
-    impact:
-      "Planned and executed multi-stakeholder technical workshops — managed timelines, resources, and volunteer coordination across a student-run developer community.",
   },
   {
     role: "Technical Secretary",
@@ -508,8 +494,7 @@ export const leadership = [
 export const achievements = [
   "Runners-up — Global Deepfake Discovery Hackathon, Cyber Peace Foundation (Mar '24)",
   "Top 50 — SIH 2025 Internal Hackathon at WeSchool; advanced to National Round (Dec '25)",
-  "Published: 'A Review Paper on Deepfake Voice Detection' — GIS Science Journal (Feb '24)",
-  "Published: 'GenAI: A Survey of Security and Privacy Threats' — NFSU Journal of Cyber Security & Digital Forensics (Jun '24)",
+  "Publication — Co-authored review paper, NFSU Journal of Cyber Security & Digital Forensics (Jun '24)",
 ];
 
 export const navLinks = [

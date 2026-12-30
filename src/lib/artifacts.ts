@@ -3,6 +3,7 @@ const artifactPaths: Record<string, string> = {
   gifting: "gifting_presentation.pdf",
   traceCarbon: "trace_presentation.pdf",
   digiyatra: "digiyatra_presentation.pdf",
+  loopsociety: "loopsociety_presentation.pdf",
 };
 
 export function getArtifactPath(project: string | null) {

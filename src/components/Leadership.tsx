@@ -1,5 +1,5 @@
 import { certifications, leadership, achievements, experience, interests, languages } from '@/data/content';
-import { Award, Star, ExternalLink, Trophy, Briefcase } from 'lucide-react';
+import { Award, Star, Trophy, Briefcase } from 'lucide-react';
 import { AnimatedSection } from '@/components/AnimatedSection';
 
 export default function Leadership() {
@@ -67,12 +67,14 @@ export default function Leadership() {
                     <p className="text-xs text-[hsl(var(--primary))]">
                       {role.organization}
                     </p>
-                    <p className="text-[10px] text-muted-foreground mt-0.5 mb-3">
+                    <p className={`text-[10px] text-muted-foreground mt-0.5${role.impact ? ' mb-3' : ''}`}>
                       {role.period}
                     </p>
-                    <p className="text-xs text-muted-foreground leading-relaxed">
-                      {role.impact}
-                    </p>
+                    {role.impact && (
+                      <p className="text-xs text-muted-foreground leading-relaxed">
+                        {role.impact}
+                      </p>
+                    )}
                   </div>
                 </div>
               </AnimatedSection>
@@ -102,9 +104,6 @@ export default function Leadership() {
                       <h3 className="text-sm font-semibold leading-snug">
                         {cert.title}
                       </h3>
-                      {cert.credentialUrl && (
-                        <ExternalLink className="w-3.5 h-3.5 text-muted-foreground shrink-0 mt-0.5" />
-                      )}
                     </div>
                     <p className="text-xs text-muted-foreground mt-0.5">
                       {cert.issuer}
@@ -112,11 +111,6 @@ export default function Leadership() {
                     <span className="chip-muted text-[10px] mt-2 inline-flex">
                       {cert.year}
                     </span>
-                    {!cert.credentialUrl && (
-                      <span className="block text-[10px] text-muted-foreground mt-2">
-                        Credential link not provided
-                      </span>
-                    )}
                   </div>
                 </div>
               </AnimatedSection>
